@@ -1,10 +1,12 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { brotliDecompressSync } from "node:zlib";
 import { createHash } from "node:crypto";
-const input = "source-archive/ac-repair-v1-restore.br.b64";
+const inputs = ["part1","part2","part3","part4a","part4b"].map(x=>`source-archive/ac-repair-v1-${x}.txt`);
 const base = "services/index.html";
 const output = "services/ac-repair/index.html";
-const ops = JSON.parse(brotliDecompressSync(Buffer.from(readFileSync(input,"utf8").trim(),"base64")).toString("utf8"));
+const encoded = inputs.map(p=>readFileSync(p,"utf8").trim()).join("");
+if (encoded.length !== 10136) throw new Error("Incomplete AC source transfer: "+encoded.length);
+const ops = JSON.parse(brotliDecompressSync(Buffer.from(encoded,"base64")).toString("utf8"));
 const original = readFileSync(base,"utf8");
 const lines = original.match(/[^\n]*\n|[^\n]+$/g) || [];
 for (const [start,end,content] of ops.reverse()) lines.splice(start,end-start,content);
