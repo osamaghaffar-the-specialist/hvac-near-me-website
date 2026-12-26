@@ -1,0 +1,17 @@
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { brotliDecompressSync } from "node:zlib";
+import { createHash } from "node:crypto";
+const input = "source-archive/ac-repair-v1-restore.br.b64";
+const base = "services/index.html";
+const output = "services/ac-repair/index.html";
+const ops = JSON.parse(brotliDecompressSync(Buffer.from(readFileSync(input,"utf8").trim(),"base64")).toString("utf8"));
+const original = readFileSync(base,"utf8");
+const lines = original.match(/[^\n]*\n|[^\n]+$/g) || [];
+for (const [start,end,content] of ops.reverse()) lines.splice(start,end-start,content);
+const restored = lines.join("");
+const sha = createHash("sha256").update(restored).digest("hex");
+const expected = "17d2d678019be241d1a3b48b429fdee86c682e29310706effbb58e85662b0f63";
+if (sha !== expected) throw new Error("Locked AC source integrity mismatch: "+sha);
+mkdirSync("services/ac-repair",{recursive:true});
+writeFileSync(output,restored,"utf8");
+console.log("Restored exact locked AC Repair V1 HTML",sha);
