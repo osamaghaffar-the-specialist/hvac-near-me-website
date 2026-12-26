@@ -1,0 +1,82 @@
+{
+  "sector-a": {
+    "sector": "Sector A",
+    "address": null,
+    "publicPhone": null,
+    "openingHours": null,
+    "googleBusinessProfileUrl": null,
+    "storefrontPhotos": [],
+    "localProof": [],
+    "approvedForIndex": false
+  },
+  "sector-b": {
+    "sector": "Sector B",
+    "address": null,
+    "publicPhone": null,
+    "openingHours": null,
+    "googleBusinessProfileUrl": null,
+    "storefrontPhotos": [],
+    "localProof": [],
+    "approvedForIndex": false
+  },
+  "sector-c": {
+    "sector": "Sector C",
+    "address": null,
+    "publicPhone": null,
+    "openingHours": null,
+    "googleBusinessProfileUrl": null,
+    "storefrontPhotos": [],
+    "localProof": [],
+    "approvedForIndex": false
+  },
+  "sector-d": {
+    "sector": "Sector D",
+    "address": null,
+    "publicPhone": null,
+    "openingHours": null,
+    "googleBusinessProfileUrl": null,
+    "storefrontPhotos": [],
+    "localProof": [],
+    "approvedForIndex": false
+  },
+  "sector-e": {
+    "sector": "Sector E",
+    "address": null,
+    "publicPhone": null,
+    "openingHours": null,
+    "googleBusinessProfileUrl": null,
+    "storefrontPhotos": [],
+    "localProof": [],
+    "approvedForIndex": false
+  },
+  "sector-f": {
+    "sector": "Sector F",
+    "address": null,
+    "publicPhone": null,
+    "openingHours": null,
+    "googleBusinessProfileUrl": null,
+    "storefrontPhotos": [],
+    "localProof": [],
+    "approvedForIndex": false
+  },
+  "sector-g": {
+    "sector": "Sector G",
+    "address": null,
+    "publicPhone": null,
+    "openingHours": null,
+    "googleBusinessProfileUrl": null,
+    "storefrontPhotos": [],
+    "localProof": [],
+    "approvedForIndex": false
+  },
+  "sector-h": {
+    "sector": "Sector H",
+    "address": null,
+    "publicPhone": null,
+    "openingHours": null,
+    "googleBusinessProfileUrl": null,
+    "storefrontPhotos": [],
+    "localProof": [],
+    "approvedForIndex": false
+  }
+}
