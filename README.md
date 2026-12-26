@@ -5,7 +5,7 @@
 
 ## Pages
 - `index.html` : **LOCKED APPROVED HOMEPAGE V16**. Copied verbatim from the approved build. Do not overwrite without explicit approval.
-- `services/index.html` : NEW Services Overview page, design proposal V1. Nine service families, matching original 3D icons, Cobalt Luxe Blue cards, Airglass Orbit glow, mobile-first navigation, working expandable service lists and universal booking request.
+- `services/index.html` : **APPROVED SERVICES PAGE V3**. Landing section and header match the locked V16 homepage: two-layer Airglass Orbit glass booking form, glowing border, branding and mobile-first layout. Includes all nine service families, 3D icons, search, Home/Business filters and expandable subservices. Only the landing/header was changed from approved Services V2; all lower sections remain unchanged.
 
 ## How To View
 Open `index.html` for homepage and `services/index.html` for next page. For best results, serve over a local HTTP server (e.g. `python -m http.server 8080` from the project root), then navigate to `http://localhost:8080/services/`.
@@ -21,4 +21,4 @@ After copy SHA256: `bdd6260998011c49f9aa6c0639b64abd770bd343c94ea1d8afa91f8ae342
 Original user-supplied brand logo, standalone WhatsApp glyph, 3D service icon assets are retained in `assets/`. They are referenced from the new page using `../assets/...`.
 
 ## Next Steps
-Create a GitHub repository called `hvac-near-me-website`, then add the files from the ZIP to its default branch. The repository has **not been created or updated by this package**. Connect the Pages/Services links in the locked homepage only after approval if the original homepage HTML must remain byte-for-byte identical.
+The private GitHub repository is active and the Services V3 page is committed to `main`. **Do not modify the approved V16 homepage without explicit user approval.** Its homepage Services navigation may need a later separately approved link update. Configure the actual business WhatsApp number before public launch.
