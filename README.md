@@ -1,24 +1,37 @@
-# HVAC Near me | Website Project
+# HVAC Near me | Bahria Town Lahore
+Mobile-first HVAC service website, with nine service families, sector and block location hierarchy, physical shop directory, useful guides, and WhatsApp-first enquiry forms.
 
-## GitHub Repository Name
-`hvac-near-me-website`
+## Site Structure
+- `/`: **Homepage V16 (approved and locked visual design)**. It is the root landing page; only footer links were connected to the multi-page website. The exact unmodified original is preserved at `archive/homepage-v16-original-locked.html`.
+- `/services/`: **Services Overview V3 (approved and locked)**, unchanged.
+- `/services/ac-repair/`: **AC Repair V1 (approved)**, the exact original source is included in the downloadable project kit, but is not yet in this repository. Transfer it before the public launch.
+- **104 new draft pages**: service families, Bahria Town location hubs, sector and block pages, branch profiles, named communities, residential/commercial solutions, guides and business information.
+- `/explore/`: Browse all planned URLs from one place.
 
-## Pages
-- `index.html` : **LOCKED APPROVED HOMEPAGE V16**. Copied verbatim from the approved build. Do not overwrite without explicit approval.
-- `services/index.html` : **APPROVED SERVICES PAGE V3**. Landing section and header match the locked V16 homepage: two-layer Airglass Orbit glass booking form, glowing border, branding and mobile-first layout. Includes all nine service families, 3D icons, search, Home/Business filters and expandable subservices. Only the landing/header was changed from approved Services V2; all lower sections remain unchanged.
+## Draft Publication Protection
+All newly generated pages use `<meta name="robots" content="noindex, follow">` until the owner provides real local details and approves the content. The current `robots.txt` allows crawling so that search engines can actually see a `noindex` tag if the draft site is accidentally deployed. Do not submit draft URLs to Google Search Console.
 
-## How To View
-Open `index.html` for homepage and `services/index.html` for next page. For best results, serve over a local HTTP server (e.g. `python -m http.server 8080` from the project root), then navigate to `http://localhost:8080/services/`.
-
-## WhatsApp Configuration
-`WHATSAPP_NUMBER` is intentionally empty in BOTH HTML files so test submissions show a message preview rather than submitting to a random number. Before launch, replace it in both files with the verified Pakistan business WhatsApp number in international format without `+`.
-
-## Homepage Lock
-Original index.html SHA256: `bdd6260998011c49f9aa6c0639b64abd770bd343c94ea1d8afa91f8ae342205d`
-After copy SHA256: `bdd6260998011c49f9aa6c0639b64abd770bd343c94ea1d8afa91f8ae342205d`
+The owner reports physical shops in Sectors A through H; **exact shop addresses, hours, phones, GBP listings, staff and customer evidence are not yet verified**. We do not invent local business details.
 
 ## Assets
-Original user-supplied brand logo, standalone WhatsApp glyph, 3D service icon assets are retained in `assets/`. They are referenced from the new page using `../assets/...`.
+`assets/3d/` contains the custom blue 3D icons; `assets/brand/` contains the original brand logo and WhatsApp artwork. Cobalt Luxe blue cards and Airglass Orbit styling follow the approved V16 design direction.
 
-## Next Steps
-The private GitHub repository is active and the Services V3 page is committed to `main`. **Do not modify the approved V16 homepage without explicit user approval.** Its homepage Services navigation may need a later separately approved link update. Configure the actual business WhatsApp number before public launch.
+## Website Navigation
+Homepage is the main root page. Footer links lead to Services, Solutions, Bahria Town, Guides, FAQs and the All Pages directory. Each draft page links to related services and location hubs.
+
+## Before Launch
+1. Confirm an HTTPS domain and real business WhatsApp number. Only then publish real contact links.
+2. Supply each actual sector shop's full street address, public hours, telephone number, storefront photos and coverage details.
+3. Add original local information to each sector/block page; consolidate near-duplicates.
+4. Verify eligibility and accuracy of individual Google Business Profiles.
+5. Approve which pages are indexable, remove `noindex` only from those pages, and validate canonical URLs.
+6. Run `SITE_URL=https://YOUR-REAL-DOMAIN.com node scripts/build-sitemap.mjs`, which creates a sitemap containing **only pages without noindex**.
+7. Deploy the website to a public host, verify real URLs and mobile navigation, add the sitemap to Search Console, and track Search / Maps / AI-discovery performance.
+
+The repository alone is source storage, **not a live public website**. High Google rankings and AI recommendations are not guaranteed.
+
+## Documents
+- `docs/ALL_PAGE_URLS.csv`
+- `docs/INDEXING_AND_BRANCH_VERIFICATION.md`
+- `data/sector-shop-details.template.json`
+- `scripts/build-sitemap.mjs`
