@@ -1,0 +1,27 @@
+name: Restore Approved AC Repair Page
+on:
+  push:
+    paths:
+      - 'source-archive/ac-repair-v1-restore.br.b64'
+      - '.github/workflows/restore-ac-repair.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: true
+      - name: Restore exact locked page and verify SHA-256
+        run: node scripts/restore-ac-repair.mjs
+      - name: Commit restored page
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add services/ac-repair/index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Restore exact approved AC Repair V1 from locked content archive"
+            git push origin HEAD:main
+          fi
