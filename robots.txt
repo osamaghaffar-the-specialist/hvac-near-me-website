@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# New draft pages have noindex meta tags.
+# Add production Sitemap URL after canonical HTTPS domain is confirmed.
