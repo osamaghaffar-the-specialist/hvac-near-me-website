@@ -2,7 +2,7 @@ name: Restore Approved AC Repair Page
 on:
   push:
     paths:
-      - 'source-archive/ac-repair-v1-restore.br.b64'
+      - 'source-archive/ac-repair-v1-part*.txt'
       - '.github/workflows/restore-ac-repair.yml'
   workflow_dispatch:
 permissions:
