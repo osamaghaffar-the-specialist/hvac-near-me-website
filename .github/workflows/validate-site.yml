@@ -24,3 +24,6 @@ jobs:
 
       - name: Audit Full Site Navigation, Anchors And Orphan Pages
         run: node scripts/check-site-navigation.mjs
+
+      - name: Verify Uniform Cobalt Luxe Header Across All 101 Pages
+        run: node scripts/check-header-uniformity.mjs
