@@ -27,3 +27,18 @@ jobs:
 
       - name: Verify Uniform Cobalt Luxe Header Across All 101 Pages
         run: node scripts/check-header-uniformity.mjs
+
+      - name: Verify Source HTML Headers Are Identical
+        run: node scripts/check-source-headers.mjs
+
+      - name: Install Chromium Browser QA Driver
+        run: npm install --no-save --no-package-lock --no-audit --no-fund puppeteer-core@24.30.0
+      - name: Compare Header Geometry And Mobile Menu In Real Chrome
+        run: node scripts/check-browser-header.mjs
+      - name: Preserve Header Comparison Screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hvac-header-consistency-screenshots
+          path: .header-qa/
+          if-no-files-found: ignore
