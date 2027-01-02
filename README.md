@@ -40,3 +40,22 @@ The source page hierarchy is frozen, **not** the unique local content. Drafts mu
 - `docs/DESIGN_SYSTEM.md`
 
 Historical plans referring to 8 or 49 physical shops are **superseded**. Do not use those historical notes as website content.
+
+
+## Technician Photo Integration (2027-01-02)
+The owner supplied five branded technician and HVAC equipment photographs. They have been optimized as WebP images in `assets/fieldwork/`.
+
+| Placement | Photos |
+|---|---|
+| Homepage, Fieldwork Section | `ac-outdoor-unit-service-team.webp` |
+| AC Repair Page | `ac-installation-technician-01.webp`, `ac-outdoor-unit-repair-technician.webp` |
+| Geyser & Water Heating Page | `geyser-repair-technician-01.webp`, `geyser-maintenance-technician-02.webp` |
+| Our Work Gallery | All five fieldwork photos |
+
+All photos have descriptive alt text, explicit dimensions, lazy loading and blue/white card styling. The previously approved homepage and AC Repair layouts retain their existing components and visual system, with new photo sections appended. Their current live source hashes now differ from historical locked *originals* due to these requested additions; original archived sources are retained.
+
+**Publishing controls:** Photo consent and permission for public display should be confirmed before advertising. The gallery does not represent photographs as independently verified completed jobs, customer testimonials or specific customer locations. Photos are of fieldwork settings, not of the Iqbal Block shop premises.
+
+**Not yet ready for customer lead intake:** The sole Iqbal Block branch still needs the verified exact public address, map pin, opening hours and official business WhatsApp/phone. No false number or Maps pin has been inserted. Preview pages remain noindex. GitHub Pages activation remains a repository-owner setting; if the deploy workflow fails at `Configure GitHub Pages`, manually enable Pages → GitHub Actions in repository Settings.
+
+**Latest automated audit:** 109 HTML files, 101 active page paths, 8 retired sector-storefront redirects, 109 preview noindex tags, zero missing internal link/asset targets in the GitHub Pages build.
