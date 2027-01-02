@@ -21,3 +21,6 @@ jobs:
         run: node scripts/check-site-structure.mjs
       - name: Audit All 99 WhatsApp Booking Forms
         run: node scripts/check-whatsapp-number.mjs
+
+      - name: Audit Full Site Navigation, Anchors And Orphan Pages
+        run: node scripts/check-site-navigation.mjs
