@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { withSharedSiteHeader } from './shared-site-header.mjs';
 
-// Makes repository-source HTML match what GitHub Pages actually publishes.
+// Makes all repository-source HTML match what GitHub Pages actually publishes.
 // Re-runnable, safe for approved page bodies; only header and its own assets change.
 const skip=new Set(['.git','.github','.pages-dist','node_modules','archive','docs','scripts','data','source-archive','generated-preview','PAGE_LINK_IMAGES','content','site','dist']);
 const changed=[],unchanged=[];
