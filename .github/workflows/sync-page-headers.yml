@@ -1,0 +1,33 @@
+name: Sync Shared Header Into Every HTML Source Page
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/sync-page-headers.mjs'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Update original HTML files to shared header
+        run: node scripts/sync-page-headers.mjs
+      - name: Commit normalized HTML
+        run: |
+          if git diff --quiet -- '*.html'; then
+            echo "All original HTML headers are already consistent."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add '*.html'
+          git commit -m "Apply one shared Cobalt Luxe header across every source HTML page"
+          git push
