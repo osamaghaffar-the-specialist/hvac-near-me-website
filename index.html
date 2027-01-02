@@ -783,6 +783,20 @@ summary{cursor:pointer;}
 @media(prefers-reduced-motion:reduce){
   .header .head-action,.header .head-action:hover{transition:none!important;transform:none!important;}
 }
+
+
+/* Fieldwork photography: scoped to avoid changing the locked V16 cards and icons. */
+.fieldwork{padding:clamp(32px,7vw,80px) 0;background:linear-gradient(160deg,#fafdff,#eaf4ff 72%,#f7fbff)}
+.fieldwork .fieldwork-layout{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr);align-items:center;gap:clamp(18px,4vw,48px)}
+.fieldwork .fieldwork-copy h2{font-size:clamp(30px,6vw,53px);line-height:1.1;letter-spacing:-.049em;color:#10365f;margin:14px 0}
+.fieldwork .fieldwork-copy .serif{color:#1778c5}
+.fieldwork .fieldwork-copy p{color:#52708d;font-size:14px;max-width:480px}
+.fieldwork .fieldwork-photo{margin:0;border:1px solid #b2d4f1;border-radius:27px;padding:9px;background:linear-gradient(125deg,#fff,#d4eaff);box-shadow:0 18px 40px rgba(29,79,136,.12);overflow:hidden}
+.fieldwork .fieldwork-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.fieldwork .fieldwork-photo figcaption{font-size:12px;color:#52718e;padding:12px 10px 5px}
+.fieldwork .fieldwork-link{display:inline-flex;margin-top:21px;border:1px solid #a5cbe9;border-radius:14px;padding:11px 17px;background:#fff;color:#0f5dab;font-size:13px;font-weight:800;text-decoration:none}
+@media(max-width:740px){.fieldwork .fieldwork-layout{grid-template-columns:1fr}.fieldwork .fieldwork-photo{order:2}}
+
 </style>
 </head><body>
 <header class="header" id="top">
@@ -868,6 +882,14 @@ summary{cursor:pointer;}
 <div class="why-row reveal"><div class="why-ico"><img alt="" aria-hidden="true" class="icon-3d icon-why" decoding="async" height="112" loading="lazy" src="assets/3d/T02_Chat.webp" width="112"/></div><div><h3>All The Details In One Chat.</h3><p>Share photos, location and details with the team through WhatsApp.</p></div></div>
 <div class="why-row reveal"><div class="why-ico"><img alt="" aria-hidden="true" class="icon-3d icon-why" decoding="async" height="112" loading="lazy" src="assets/3d/U02_Trust_Shield.webp" width="112"/></div><div><h3>Discuss Before Approving.</h3><p>Ask about inspection charges, quotation and scope before any work starts.</p></div></div>
 </div></div></section>
+<section class="fieldwork" id="fieldwork" aria-labelledby="fieldwork-title">
+<div class="wrap fieldwork-layout">
+<div class="fieldwork-copy"><span class="eyebrow">Our Technicians &amp; Equipment</span>
+<h2 id="fieldwork-title">A Closer Look At <span class="serif"><em>HVAC Fieldwork.</em></span></h2>
+<p>Explore photos of technicians, AC units and heating equipment. From routine questions to complex systems, start with one request and discuss what your equipment needs before any work is approved.</p>
+<a class="fieldwork-link" href="/our-work/">Explore Our Work Photos</a></div>
+<figure class="fieldwork-photo"><img src="assets/fieldwork/ac-outdoor-unit-service-team.webp" alt="HVAC technician standing among outdoor air conditioning units and installation equipment" loading="lazy" decoding="async" width="1080" height="810"><figcaption>Outdoor AC units and field-service equipment.</figcaption></figure>
+</div></section>
 <section class="areas" id="areas"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">Our starting service area</span><h2>Right Where <span class="serif"><em>You Need Us.</em></span></h2><p>We are beginning with Bahria Town Lahore. Select your sector or enter any Lahore address in the form to request availability.</p></div><div class="areas-panel reveal"><div class="areas-location"><span class="areas-location-icon"><img alt="" aria-hidden="true" class="icon-3d icon-location" decoding="async" height="112" loading="lazy" src="assets/3d/T01_Service_Areas.webp" width="112"/></span><div><strong>Bahria Town, Lahore</strong><small>Core sectors A–F • Other areas on request</small></div></div><div class="sector-grid"><a class="sector-chip" data-sector="Sector A" href="#booking"><span>Sector</span><strong>A</strong><img alt="" aria-hidden="true" class="icon-3d icon-sector" decoding="async" height="112" loading="lazy" src="assets/3d/U01_Open_Service.webp" width="112"/></a><a class="sector-chip" data-sector="Sector B" href="#booking"><span>Sector</span><strong>B</strong><img alt="" aria-hidden="true" class="icon-3d icon-sector" decoding="async" height="112" loading="lazy" src="assets/3d/U01_Open_Service.webp" width="112"/></a><a class="sector-chip" data-sector="Sector C" href="#booking"><span>Sector</span><strong>C</strong><img alt="" aria-hidden="true" class="icon-3d icon-sector" decoding="async" height="112" loading="lazy" src="assets/3d/U01_Open_Service.webp" width="112"/></a><a class="sector-chip" data-sector="Sector D" href="#booking"><span>Sector</span><strong>D</strong><img alt="" aria-hidden="true" class="icon-3d icon-sector" decoding="async" height="112" loading="lazy" src="assets/3d/U01_Open_Service.webp" width="112"/></a><a class="sector-chip" data-sector="Sector E" href="#booking"><span>Sector</span><strong>E</strong><img alt="" aria-hidden="true" class="icon-3d icon-sector" decoding="async" height="112" loading="lazy" src="assets/3d/U01_Open_Service.webp" width="112"/></a><a class="sector-chip" data-sector="Sector F" href="#booking"><span>Sector</span><strong>F</strong><img alt="" aria-hidden="true" class="icon-3d icon-sector" decoding="async" height="112" loading="lazy" src="assets/3d/U01_Open_Service.webp" width="112"/></a><span class="sector-chip subdued"><span>Sector</span><strong>G</strong><small>Confirm</small></span><span class="sector-chip subdued"><span>Sector</span><strong>H</strong><small>Confirm</small></span></div><p class="areas-note">Sectors G–H and nearby Lahore locations: coverage to be confirmed before booking. Sector links currently return to the universal booking form.</p></div></div></section>
 <section class="blog" id="blog"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">Helpful reading / Coming soon</span><h2>Better Decisions Begin <span class="serif"><em>With Knowing.</em></span></h2><p>Planned guides for Lahore households and businesses. Blog links will go live with the dedicated article pages.</p></div><div class="blog-list">
 <article class="blog-card reveal"><div class="blog-symbol"><img alt="" aria-hidden="true" class="icon-3d icon-blog" decoding="async" height="112" loading="lazy" src="assets/3d/S01_AC_Repair.webp" width="112"/></div><div><h3>AC Not Cooling? What To Check First.</h3><p>Cooling guide • planned article</p></div><img alt="" aria-hidden="true" class="icon-3d icon-blog-next" decoding="async" height="112" loading="lazy" src="assets/3d/U03_Next.webp" width="112"/></article>

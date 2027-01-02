@@ -448,6 +448,18 @@ body{background:linear-gradient(180deg,#eaf4ff 0,#f6faff 18%,#eaf4ff 100%)}
 @media(min-width:790px){.ac-intro-grid{grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);gap:42px}.ac-hero-art{min-height:335px}.ac-issue-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.ac-issue-card{grid-template-columns:60px 1fr;gap:12px;min-height:159px}.ac-issue-card .issue-icon{width:60px}.ac-issue-card .issue-icon img{width:57px;height:57px}.ac-issue-card .issue-text b{font-size:22px}.ac-service-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.ac-clarity-glass{flex-direction:row;text-align:left;gap:35px;padding:42px 48px}.ac-clarity-content .eyebrow{justify-content:start}.ac-clarity-items{justify-content:flex-start}.ac-clarity-art img{width:165px;height:165px}.ac-clarity-content h2{margin-left:0}.ac-cta-glass{padding:48px 54px}.ac-cta-art{right:22px;top:10px;width:210px;height:210px;opacity:.44}.ac-cta-copy{max-width:650px}}
 @media(max-width:350px){.ac-issue-card{grid-template-columns:60px minmax(0,1fr);gap:11px;padding:14px 12px}.ac-issue-card .issue-icon{width:60px}.ac-issue-card .issue-icon img{width:56px;height:56px}.ac-intro-metrics span{font-size:9px}.ac-issue-note a{margin-left:0}.ac-service-card{padding:19px 17px}.ac-cta-glass{padding:27px 20px}}
 @media(prefers-reduced-motion:reduce){.ac-main-art{animation:none}.ac-issue-card{transition:none}}
+
+
+/* Original photos, distinct from approved custom 3D service icons. */
+.ac-field-photos{padding:clamp(34px,6vw,70px) 0;background:linear-gradient(180deg,#f6fbff,#e9f3ff)}
+.ac-field-photos h2{font-size:clamp(29px,6vw,44px);color:#113a63;line-height:1.13;letter-spacing:-.045em;margin:12px 0}
+.ac-field-photos .ac-photo-intro{font-size:14px;color:#58718b;max-width:660px;line-height:1.75;margin:0 0 20px}
+.ac-field-photos .ac-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.ac-field-photos figure{margin:0;border:1px solid #b6d6f2;border-radius:25px;padding:9px;background:linear-gradient(135deg,#fff,#dceeff);box-shadow:0 10px 25px rgba(20,69,115,.1);min-width:0}
+.ac-field-photos figure img{width:100%;height:clamp(250px,43vw,390px);object-fit:cover;object-position:center 32%;border-radius:18px}
+.ac-field-photos figcaption{padding:10px 8px 4px;color:#496a89;font-weight:650;font-size:12px;line-height:1.55}
+@media(max-width:650px){.ac-field-photos .ac-photo-grid{grid-template-columns:1fr}.ac-field-photos figure img{height:360px}}
+
 </style></head><body><header class="header" id="top">
 <div class="wrap header-row">
 <a aria-label="HVAC Near me Homepage" class="brand" href="../../index.html"><img alt="HVAC Near me Logo" class="bare-brand-mark" decoding="async" height="48" src="../../assets/brand/hvac_brand_mark_no_tile.webp" width="48"/><span class="brand-name">HVAC <strong>Near me</strong></span></a>
@@ -535,6 +547,13 @@ body{background:linear-gradient(180deg,#eaf4ff 0,#f6faff 18%,#eaf4ff 100%)}
 </div>
 </div>
 </section>
+<section class="ac-field-photos" aria-labelledby="ac-photo-heading"><div class="wrap">
+<span class="eyebrow">AC Work Environments</span><h2 id="ac-photo-heading">Technicians &amp; Equipment, Up Close.</h2>
+<p class="ac-photo-intro">These photos show split AC installation and outdoor-unit service settings. The right inspection and work plan depends on your AC model, symptoms and site conditions.</p>
+<div class="ac-photo-grid">
+<figure><img src="../../assets/fieldwork/ac-installation-technician-01.webp" alt="HVAC technician in navy uniform beside an indoor wall-mounted split AC unit" loading="lazy" decoding="async" width="787" height="1050"><figcaption>Indoor split AC installation setup.</figcaption></figure>
+<figure><img src="../../assets/fieldwork/ac-outdoor-unit-repair-technician.webp" alt="HVAC technician with tools next to outdoor AC equipment" loading="lazy" decoding="async" width="787" height="1050"><figcaption>Outdoor AC equipment and service tools.</figcaption></figure>
+</div><p style="margin-top:17px"><a href="/our-work/">See More HVAC Photos</a></p></div></section>
 <section aria-labelledby="clarity-heading" class="ac-clarity">
 <div class="wrap">
 <div class="ac-clarity-glass reveal">
