@@ -19,3 +19,5 @@ jobs:
         run: node scripts/build-github-pages.mjs
       - name: Audit Internal Links, Draft Indexing And Branch Accuracy
         run: node scripts/check-site-structure.mjs
+      - name: Audit All 99 WhatsApp Booking Forms
+        run: node scripts/check-whatsapp-number.mjs
