@@ -1,3 +1,5 @@
+> **HISTORICAL DOCUMENT, SUPERSEDED ON 2027-01-02.** HVAC Near me now has exactly ONE planned physical location, in Iqbal Block, Sector E, Bahria Town Lahore. References below to 8/49 shops, old inventories, and earlier deployment statuses are not current. Use [`FINAL_SITE_ARCHITECTURE_ONE_BRANCH_2027-01-02.md`](FINAL_SITE_ARCHITECTURE_ONE_BRANCH_2027-01-02.md) and the current `README.md` instead.
+
 # HVAC Near me | GitHub Preview & Sitewide SEO Audit
 Audit date: 2026-12-27
 Scope: 108 HTML pages in the website's current publishing package (107 planned pages plus the /explore/ directory). Based on the source package, the connected GitHub repository, and the GitHub Actions build log.

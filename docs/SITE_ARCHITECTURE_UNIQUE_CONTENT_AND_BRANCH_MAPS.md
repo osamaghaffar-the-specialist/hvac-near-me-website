@@ -1,3 +1,5 @@
+> **HISTORICAL DOCUMENT, SUPERSEDED ON 2027-01-02.** HVAC Near me now has exactly ONE planned physical location, in Iqbal Block, Sector E, Bahria Town Lahore. References below to 8/49 shops, old inventories, and earlier deployment statuses are not current. Use [`FINAL_SITE_ARCHITECTURE_ONE_BRANCH_2027-01-02.md`](FINAL_SITE_ARCHITECTURE_ONE_BRANCH_2027-01-02.md) and the current `README.md` instead.
+
 # HVAC Near me | Verified GitHub Site Architecture and Unique-Content Launch Plan
 
 **Inventory source:** connected repository `osamaghaffar-the-specialist/hvac-near-me-website`, branch `main`, verified 2026-12-27. Page routes listed below are actual `index.html` files, not proposals.
