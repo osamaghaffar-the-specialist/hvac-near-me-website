@@ -1,0 +1,62 @@
+{
+  "businessName": "HVAC Near me",
+  "model": "single-physical-branch-with-service-area-coverage",
+  "lastUpdated": "2027-01-02",
+  "primaryLocation": {
+    "name": "HVAC Near me Main Branch",
+    "block": "Iqbal Block",
+    "sector": "Sector E",
+    "area": "Bahria Town",
+    "city": "Lahore",
+    "province": "Punjab",
+    "country": "Pakistan",
+    "streetAddress": null,
+    "shopNumber": null,
+    "plazaOrMarket": null,
+    "googleMapsPinUrl": null,
+    "publicPhone": null,
+    "whatsApp": null,
+    "openingHours": null,
+    "googleBusinessProfileUrl": null,
+    "storefrontPhotos": [],
+    "addressVerified": false,
+    "gbpVerified": false
+  },
+  "physicalBranchesCount": 1,
+  "googleBusinessProfilesPlanned": 1,
+  "serviceAreas": {
+    "sectors": [
+      "Sector A",
+      "Sector B",
+      "Sector C",
+      "Sector D",
+      "Sector E",
+      "Sector F",
+      "Sector G",
+      "Sector H"
+    ],
+    "namedCommunities": [
+      "Overseas Enclave",
+      "Safari Villas",
+      "Golf View Residencia"
+    ],
+    "coverageRequiresOperationalConfirmation": true,
+    "sectorAndBlockPagesAreNotPhysicalBranchPages": true
+  },
+  "seo": {
+    "draftsNoindex": true,
+    "enableCanonicalAfterDomainAndFinalUrlVerified": true,
+    "locationSchemaOnlyWithRealEvidence": true,
+    "uniqueLocalContentRequiredBeforeIndexing": true
+  },
+  "retiredBranchRoutes": [
+    "/branches/sector-a/",
+    "/branches/sector-b/",
+    "/branches/sector-c/",
+    "/branches/sector-d/",
+    "/branches/sector-e/",
+    "/branches/sector-f/",
+    "/branches/sector-g/",
+    "/branches/sector-h/"
+  ]
+}
