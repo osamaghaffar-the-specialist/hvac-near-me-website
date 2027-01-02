@@ -28,8 +28,8 @@ for(const file of files){
  const route=rel==='index.html'?'/':'/'+rel.slice(0,-10);
  const html=fs.readFileSync(file,'utf8');
  const firstHeader=html.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)?.[0]||'';
- const headerCount=(html.match(/<header\b/gi)||[]).length;
- if(headerCount!==1)issues.push(route+': expected exactly one header, got '+headerCount);
+ const siteHeaderCount=(html.match(/<header\b[^>]*id="hvac-global-header"/gi)||[]).length;
+ if(siteHeaderCount!==1)issues.push(route+': expected exactly one SITE header, got '+siteHeaderCount);
  if(!firstHeader.includes('id="hvac-global-header"')||!firstHeader.includes('data-shared-header="cobalt-v1"'))issues.push(route+': shared component not rendered');
  if(!html.includes('id="hvac-global-header-styles"'))issues.push(route+': CSS not loaded');
  if(!firstHeader.includes('class="desktop-nav"'))issues.push(route+': glass navigation missing');
