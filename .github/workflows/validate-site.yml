@@ -1,0 +1,21 @@
+name: Validate HVAC Near me Website Structure
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+      - name: Set Up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build GitHub Pages Preview
+        run: node scripts/build-github-pages.mjs
+      - name: Audit Internal Links, Draft Indexing And Branch Accuracy
+        run: node scripts/check-site-structure.mjs
