@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { withSharedSiteHeader } from './shared-site-header.mjs';
 
 // Build a GitHub Pages project-path preview without changing approved source HTML.
 const repoName = (process.env.GITHUB_REPOSITORY || 'osamaghaffar-the-specialist/hvac-near-me-website').split('/').at(-1);
@@ -28,9 +29,14 @@ function walk(dir = '.') {
     const dest = path.join(out, src);
     fs.mkdirSync(path.dirname(dest), {recursive: true});
     if (ext === '.html' || ext === '.css') {
-      let body = rebase(fs.readFileSync(src, 'utf8'));
+      let body = fs.readFileSync(src, 'utf8');
       if (ext === '.html') {
+        // Single source of truth for header design. The approved source body is preserved.
+        body = withSharedSiteHeader(body, src);
         htmlCount++;
+      }
+      body = rebase(body);
+      if (ext === '.html') {
         if (process.env.PREVIEW_NOINDEX !== 'false') {
           // Only mutate the preview artifact. Preserve the locked HTML source as-is.
           // Remove any pre-existing robots meta, including index,follow with reversed attribute order.
