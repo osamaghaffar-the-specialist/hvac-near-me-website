@@ -42,3 +42,4 @@ jobs:
           name: hvac-header-consistency-screenshots
           path: .header-qa/
           if-no-files-found: ignore
+          include-hidden-files: true
