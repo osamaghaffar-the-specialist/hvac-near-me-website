@@ -31,7 +31,10 @@ function walk(dir = '.') {
       let body = rebase(fs.readFileSync(src, 'utf8'));
       if (ext === '.html') {
         htmlCount++;
-        if (process.env.PREVIEW_NOINDEX !== 'false' && !/<meta\b[^>]*\bname\s*=\s*['"]robots['"][^>]*>/i.test(body)) {
+        if (process.env.PREVIEW_NOINDEX !== 'false') {
+          // Only mutate the preview artifact. Preserve the locked HTML source as-is.
+          // Remove any pre-existing robots meta, including index,follow with reversed attribute order.
+          body = body.replace(/<meta\b(?=[^>]*\bname\s*=\s*['"]robots['"])[^>]*>/gi, '');
           body = body.replace(/<head\b[^>]*>/i, tag => tag + '\n<meta name="robots" content="noindex, follow">');
         }
       }
