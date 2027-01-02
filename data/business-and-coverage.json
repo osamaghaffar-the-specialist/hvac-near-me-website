@@ -14,13 +14,15 @@
     "shopNumber": null,
     "plazaOrMarket": null,
     "googleMapsPinUrl": null,
-    "publicPhone": null,
-    "whatsApp": null,
+    "publicPhone": "03324218325",
+    "whatsApp": "03324218325",
     "openingHours": null,
     "googleBusinessProfileUrl": null,
     "storefrontPhotos": [],
     "addressVerified": false,
-    "gbpVerified": false
+    "gbpVerified": false,
+    "whatsAppInternational": "923324218325",
+    "whatsAppLink": "https://wa.me/923324218325"
   },
   "physicalBranchesCount": 1,
   "googleBusinessProfilesPlanned": 1,

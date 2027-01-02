@@ -59,3 +59,6 @@ All photos have descriptive alt text, explicit dimensions, lazy loading and blue
 **Not yet ready for customer lead intake:** The sole Iqbal Block branch still needs the verified exact public address, map pin, opening hours and official business WhatsApp/phone. No false number or Maps pin has been inserted. Preview pages remain noindex. GitHub Pages activation remains a repository-owner setting; if the deploy workflow fails at `Configure GitHub Pages`, manually enable Pages → GitHub Actions in repository Settings.
 
 **Latest automated audit:** 109 HTML files, 101 active page paths, 8 retired sector-storefront redirects, 109 preview noindex tags, zero missing internal link/asset targets in the GitHub Pages build.
+
+## Official Customer WhatsApp (2027-01-02)
+Official number confirmed by owner: **0332 4218325**. International click-to-chat: **https://wa.me/923324218325**. Sending a prefilled message requires the visitor to tap Send inside WhatsApp, and an appointment is not confirmed until the team replies. Exact branch street address and customer-facing hours are pending.
