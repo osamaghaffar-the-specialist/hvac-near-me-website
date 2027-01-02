@@ -72,7 +72,7 @@ try{
   if(info.sticky!=='sticky')issues.push('Header not sticky '+route);
   if(route==='/')baseline=info;
   if(baseline&&route!=='/')compare(baseline,info,route,1440);
-  if(screenshotRoutes.has(route)){await page.locator('#hvac-global-header').screenshot({path:'.header-qa/desktop-'+(route==='/'?'home':route.split('/').filter(Boolean).join('-'))+'.png'});}
+  if(screenshotRoutes.has(route)){await (await page.$('#hvac-global-header')).screenshot({path:'.header-qa/desktop-'+(route==='/'?'home':route.split('/').filter(Boolean).join('-'))+'.png'});}
   checked++;
  }
  await page.close();
@@ -86,7 +86,7 @@ try{
   if(!info){issues.push('No mobile header: '+route);continue;}
   if(!baselineMobile)baselineMobile=info;else compare(baselineMobile,info,route,390);
   if(info.navDisplay!=='none')issues.push('Desktop menu visible on mobile '+route);
-  if(screenshotRoutes.has(route)){await mob.locator('#hvac-global-header').screenshot({path:'.header-qa/mobile-'+(route==='/'?'home':route.split('/').filter(Boolean).join('-'))+'.png'});}
+  if(screenshotRoutes.has(route)){await (await mob.$('#hvac-global-header')).screenshot({path:'.header-qa/mobile-'+(route==='/'?'home':route.split('/').filter(Boolean).join('-'))+'.png'});}
   const btn=await mob.$('#hvac-header-menu-toggle');if(!btn){issues.push('No mobile toggle '+route);continue}
   await btn.click();
   const expanded=await mob.evaluate(()=>({isOpen:document.getElementById('hvac-header-menu-toggle')?.getAttribute('aria-expanded'),display:getComputedStyle(document.getElementById('mobile-nav')).display}));
