@@ -102,6 +102,9 @@ export function withSharedSiteHeader(html,file) {
  const rel=path.relative('.',file).split(path.sep).join('/');
  // Do not modify the eight historical noindex redirects.
  if(/^branches\/sector-[a-h]\/index\.html$/.test(rel))return html;
+ // Idempotent source + deployment transform: strip earlier shared assets first.
+ html=html.replace(/<style id="hvac-global-header-styles">[\s\S]*?<\/style>/g,'');
+ html=html.replace(/<script id="hvac-global-header-mobile-script">[\s\S]*?<\/script>/g,'');
  const match=/<header\b[^>]*>[\s\S]*?<\/header>/i.exec(html);
  if(!match)throw new Error('Expected site header in '+rel);
  const route=routeFor(file);
